@@ -67,7 +67,7 @@ def render_public_lookup_page() -> str:
     <article class="card large"><p class="kicker">Boundary</p><h2>No appointment decisions</h2><div class="result warning"><p>Townlight Boards does not appoint members, remove members, make legal determinations, call live LLMs, publish official notices, or replace the clerk's board system of record.</p></div></article>
   </section>
 </main>
-<footer><p>Townlight Boards is part of the AGPL-3.0 Townlight open-source municipal AI project.</p></footer>
+<footer><p>Townlight Boards is part of the Apache-2.0 Townlight open-source municipal AI project. Code: Apache-2.0 · Documents: CC BY 4.0</p></footer>
 </body>
 </html>
 """
